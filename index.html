@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>花栖 · 以花传情 | 城中花艺工作室</title>
+  <meta name="description" content="花栖是一家专注花艺设计的城市工作室，提供花束定制、婚礼花艺、订阅配送与花艺课程。每一束花，都是一封手写信。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>" />
+</head>
+<body>
+
+  <!-- 装饰花卉 SVG -->
+  <div class="decor" aria-hidden="true">
+    <svg class="decor-top-left" viewBox="0 0 200 200" fill="none"><use href="#branch"/></svg>
+    <svg class="decor-bottom-right" viewBox="0 0 200 200" fill="none"><use href="#branch"/></svg>
+  </div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="branch" viewBox="0 0 200 200">
+        <path d="M20 180c30-10 50-40 60-80s30-70 70-80" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+        <circle cx="60" cy="100" r="9" fill="currentColor" opacity="0.85"/>
+        <circle cx="60" cy="100" r="4" fill="#fff" opacity="0.6"/>
+        <circle cx="100" cy="70" r="7" fill="currentColor" opacity="0.7"/>
+        <path d="M58 100c-8-12-8-24 0-36M62 100c8-12 8-24 0-36M60 100v20" stroke="currentColor" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+        <path d="M150 40c6-6 14-6 14 0 0 8-14 14-14 14s-14-6-14-14c0-6 8-6 14 0z" fill="currentColor" opacity="0.8"/>
+        <path d="M40 160c-6 0-10-6-6-10 4-2 12 4 12 4s4 8-6 6z" fill="currentColor" opacity="0.6"/>
+      </symbol>
+      <symbol id="bloom" viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="8" fill="#e8a87c"/>
+        <g fill="#e8b4b8">
+          <ellipse cx="50" cy="28" rx="10" ry="16"/>
+          <ellipse cx="50" cy="72" rx="10" ry="16"/>
+          <ellipse cx="28" cy="50" rx="16" ry="10"/>
+          <ellipse cx="72" cy="50" rx="16" ry="10"/>
+          <ellipse cx="34" cy="34" rx="12" ry="14" transform="rotate(-45 34 34)"/>
+          <ellipse cx="66" cy="34" rx="12" ry="14" transform="rotate(45 66 34)"/>
+          <ellipse cx="34" cy="66" rx="12" ry="14" transform="rotate(45 34 66)"/>
+          <ellipse cx="66" cy="66" rx="12" ry="14" transform="rotate(-45 66 66)"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- 导航 -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-emoji">🌸</span>
+        <span class="brand-name">花栖 <em>Flora</em></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#story">关于</a>
+        <a href="#bouquets">花束</a>
+        <a href="#services">服务</a>
+        <a href="#gallery">作品</a>
+        <a href="#course">课程</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-ghost" href="#subscribe">订阅鲜花</a>
+        <a class="btn btn-primary" href="#order">立即订花</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 英雄区 -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <span class="eyebrow">— 城中花艺工作室 —</span>
+      <h1>每一束花<br/>都是一封<span class="script">手写信</span></h1>
+      <p class="hero-lead">
+        在花栖，我们相信花不只是装饰，而是一种语言。<br/>
+        季节花材、手工扎制、当日送达——为你传递此刻想说的话。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="#order">
+          定制一束花
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-ghost btn-lg" href="#bouquets">浏览花束</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>8 年</strong><span>花艺经验</span></div>
+        <div><strong>30,000+</strong><span>束鲜花送达</span></div>
+        <div><strong>4.9★</strong><span>顾客评分</span></div>
+      </div>
+    </div>
+    <!-- 英雄区花卉插画 -->
+    <div class="hero-art" aria-hidden="true">
+      <div class="vase">
+        <div class="vase-neck"></div>
+        <div class="vase-body"></div>
+        <div class="stems">
+          <span class="flower f1"><svg viewBox="0 0 100 100"><use href="#bloom"/></svg></span>
+          <span class="flower f2"><svg viewBox="0 0 100 100"><use href="#bloom"/></svg></span>
+          <span class="flower f3"><svg viewBox="0 0 100 100"><use href="#bloom"/></svg></span>
+          <span class="flower f4"><svg viewBox="0 0 100 100"><use href="#bloom"/></svg></span>
+          <span class="flower f5"><svg viewBox="0 0 100 100"><use href="#bloom"/></svg></span>
+          <span class="leaf l1"></span>
+          <span class="leaf l2"></span>
+          <span class="leaf l3"></span>
+        </div>
+      </div>
+      <div class="petals" id="petals"></div>
+    </div>
+    <div class="scroll-hint"><span></span>向下滚动</div>
+  </section>
+
+  <!-- 信任条 -->
+  <section class="ribbon">
+    <div class="ribbon-track" id="ribbonTrack">
+      <span>季节花材 ✦ 手工扎制 ✦ 当日送达 ✦ 免费改期 ✦ 7天鲜花保证 ✦ 婚礼花艺 ✦ 企业订花 ✦ 花艺课程 ✦</span>
+    </div>
+  </section>
+
+  <!-- 关于 / 故事 -->
+  <section class="section" id="story">
+    <div class="story-split">
+      <div class="story-img" aria-hidden="true">
+        <div class="img-card img-1"></div>
+        <div class="img-card img-2"></div>
+        <div class="story-badge"><strong>8</strong>年花艺之旅</div>
+      </div>
+      <div class="story-copy">
+        <span class="kicker">关于花栖</span>
+        <h2>从一支玫瑰开始，<br/>到一座城市的<span class="script">温柔</span></h2>
+        <p>2018 年，主理人 Ling 在街角开了一间只有六平米的花房。八年过去，花栖已成为城中许多人传递心意时第一个想到的名字。</p>
+        <p>我们坚持只用当季花材、亲手扎制每一束花，并附上一张手写卡片——因为花会凋谢，但被记住的心意不会。</p>
+        <ul class="story-list">
+          <li><span class="check">✓</span> 当季鲜花，产地可溯</li>
+          <li><span class="check">✓</span> 资深花艺师手工扎制</li>
+          <li><span class="check">✓</span> 手写贺卡，免费代笔</li>
+          <li><span class="check">✓</span> 当日制作，当日送达</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 花束 -->
+  <section class="section section-alt" id="bouquets">
+    <div class="section-head">
+      <span class="kicker">精选花束</span>
+      <h2>为不同心意，<span class="script">备好不同花</span></h2>
+      <p>每束花皆可定制花材、配色与贺卡，下单后 3 小时内开始制作。</p>
+    </div>
+
+    <div class="bouquet-grid">
+      <article class="bouquet-card">
+        <div class="bouquet-img b-1"><span class="tag">热卖</span></div>
+        <div class="bouquet-info">
+          <h3>晨雾玫瑰</h3>
+          <p>粉佳人玫瑰 × 尤加利 × 银叶菊</p>
+          <div class="price-row">
+            <span class="price">¥288</span>
+            <a class="btn btn-small" href="#order">选购</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="bouquet-card">
+        <div class="bouquet-img b-2"><span class="tag new">新品</span></div>
+        <div class="bouquet-info">
+          <h3>盛夏芍药</h3>
+          <p>粉卷芍药 × 满天星 × 蕾丝花</p>
+          <div class="price-row">
+            <span class="price">¥368</span>
+            <a class="btn btn-small" href="#order">选购</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="bouquet-card">
+        <div class="bouquet-img b-3"><span class="tag">限量</span></div>
+        <div class="bouquet-info">
+          <h3>暮色铃兰</h3>
+          <p>铃兰 × 鸢尾 × 黑种草</p>
+          <div class="price-row">
+            <span class="price">¥428</span>
+            <a class="btn btn-small" href="#order">选购</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="bouquet-card">
+        <div class="bouquet-img b-4"></div>
+        <div class="bouquet-info">
+          <h3>晴空郁金</h3>
+          <p>荷兰郁金香 × 洋桔梗 × 翠珠</p>
+          <div class="price-row">
+            <span class="price">¥328</span>
+            <a class="btn btn-small" href="#order">选购</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="bouquet-card">
+        <div class="bouquet-img b-5"></div>
+        <div class="bouquet-info">
+          <h3>初雪山茶</h3>
+          <p>白山茶 × 雪柳 × 棉花</p>
+          <div class="price-row">
+            <span class="price">¥298</span>
+            <a class="btn btn-small" href="#order">选购</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="bouquet-card">
+        <div class="bouquet-img b-6"><span class="tag">人气</span></div>
+        <div class="bouquet-info">
+          <h3>蜜桃假日</h3>
+          <p>蜜桃康乃馨 × 多头玫瑰 × 尤加利</p>
+          <div class="price-row">
+            <span class="price">¥258</span>
+            <a class="btn btn-small" href="#order">选购</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 服务 -->
+  <section class="section" id="services">
+    <div class="section-head">
+      <span class="kicker">我们的服务</span>
+      <h2>不止卖花，<span class="script">更替你完成表达</span></h2>
+    </div>
+    <div class="service-grid">
+      <div class="service-card">
+        <span class="service-ico">💐</span>
+        <h3>花束定制</h3>
+        <p>描述收花人、场合与预算，花艺师为你量身设计配色与花材。</p>
+      </div>
+      <div class="service-card">
+        <span class="service-ico">💌</span>
+        <h3>订阅配送</h3>
+        <p>每周 / 每月一束当季鲜花直送家中或办公桌，让生活常有花开。</p>
+      </div>
+      <div class="service-card">
+        <span class="service-ico">💍</span>
+        <h3>婚礼花艺</h3>
+        <p>手捧、胸花、桌花与现场布置，一站式呈现你的婚礼色调。</p>
+      </div>
+      <div class="service-card">
+        <span class="service-ico">🏢</span>
+        <h3>企业订花</h3>
+        <p>前台插花、活动花艺、商务馈赠，签约享固定档期与优惠。</p>
+      </div>
+      <div class="service-card">
+        <span class="service-ico">🕯️</span>
+        <h3>追思花礼</h3>
+        <p>花圈、花篮与白事布置，以得体的花表达庄重的告别。</p>
+      </div>
+      <div class="service-card">
+        <span class="service-ico">🎂</span>
+        <h3>节日礼盒</h3>
+        <p>情人节、母亲节、毕业季限定礼盒，花与甜品同盒送达。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅区 -->
+  <section class="section section-alt" id="subscribe">
+    <div class="subscribe-band">
+      <div class="subscribe-copy">
+        <span class="kicker light">鲜花订阅</span>
+        <h2>让每周的桌前，<br/>都有一束<span class="script light">当季花开</span></h2>
+        <p>选择你的频率与花量，我们按时令选花、亲手扎制、准时送达。可随时暂停或取消。</p>
+        <ul class="sub-plans">
+          <li><strong>每周一束</strong><span>¥168 / 起</span></li>
+          <li><strong>每两周一束</strong><span>¥198 / 起</span></li>
+          <li><strong>每月一束</strong><span>¥258 / 起</span></li>
+        </ul>
+      </div>
+      <form class="subscribe-form" onsubmit="return subscribe(event)">
+        <h3>开启你的鲜花订阅</h3>
+        <div class="field">
+          <label>姓名</label>
+          <input type="text" placeholder="如何称呼你" required />
+        </div>
+        <div class="field">
+          <label>手机号</label>
+          <input type="tel" placeholder="用于配送与提醒" required />
+        </div>
+        <div class="field">
+          <label>订阅频率</label>
+          <select>
+            <option>每周一束</option>
+            <option>每两周一束</option>
+            <option>每月一束</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">立即开通</button>
+        <p class="form-note">首单立减 ¥30，无最低消费期限。</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- 作品画廊 -->
+  <section class="section" id="gallery">
+    <div class="section-head">
+      <span class="kicker">花艺作品</span>
+      <h2>近期<span class="script">花房作品</span></h2>
+      <p>每一束背后，都是一个值得被记住的故事。</p>
+    </div>
+    <div class="gallery">
+      <div class="gallery-item g1"><span class="cap">婚礼手捧 · 暮色铃兰</span></div>
+      <div class="gallery-item g2"><span class="cap">生日花束 · 蜜桃假日</span></div>
+      <div class="gallery-item g3"><span class="cap">桌花 · 晨雾玫瑰</span></div>
+      <div class="gallery-item g4"><span class="cap">追思花篮 · 白山茶</span></div>
+      <div class="gallery-item g5"><span class="cap">节日礼盒 · 情人节限定</span></div>
+      <div class="gallery-item g6"><span class="cap">企业前台 · 芍药插花</span></div>
+    </div>
+  </section>
+
+  <!-- 评价 -->
+  <section class="section section-alt" id="reviews">
+    <div class="section-head">
+      <span class="kicker">顾客说</span>
+      <h2>那些被花<span class="script">记住了的人</span></h2>
+    </div>
+    <div class="review-grid">
+      <figure class="review-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>"母亲节订了『初雪山茶』，妈妈收到时眼眶红了。卡片上竟然真的有人手写了一句话，太用心了。"</blockquote>
+        <figcaption><span class="avatar">A</span><span><strong>阿琳</strong><em>送给妈妈</em></span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>"求婚那天手捧是花栖做的，铃兰配鸢尾，太太说比婚纱还美。婚礼现场花艺也全包了，省心。"</blockquote>
+        <figcaption><span class="avatar">Z</span><span><strong>Z同学</strong><em>婚礼花艺</em></span></figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>"公司前台订了半年的花，每周三准时到，客户进门都说好看。花材新鲜能养近两周。"</blockquote>
+        <figcaption><span class="avatar">L</span><span><strong>林经理</strong><em>企业订花</em></span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 花艺课程 -->
+  <section class="section" id="course">
+    <div class="course-band">
+      <div class="course-copy">
+        <span class="kicker light">花艺课程</span>
+        <h2>亲手扎一束，<br/>送给<span class="script light">心里的那个人</span></h2>
+        <p>每月周末开放小班花艺体验课，2 小时学会基础螺旋扎法，带走自己的作品。零基础友好，花材工具全包。</p>
+        <div class="course-meta">
+          <div><strong>2h</strong><span>课程时长</span></div>
+          <div><strong>4-6</strong><span>人小班</span></div>
+          <div><strong>¥298</strong><span>含花材</span></div>
+        </div>
+        <a class="btn btn-light btn-lg" href="#order">预约下一期</a>
+      </div>
+      <div class="course-art" aria-hidden="true">
+        <div class="course-circle"></div>
+        <span class="course-emoji">🌷</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订花 CTA -->
+  <section class="cta-final" id="order">
+    <div class="cta-final-inner">
+      <span class="kicker light">现在下单</span>
+      <h2>今天就送一束花，<br/>给那个<span class="script light">该被惦记的人</span></h2>
+      <p>当日制作，当日送达。市区 3 小时极速达，附手写贺卡。</p>
+      <div class="cta-actions">
+        <a class="btn btn-light btn-lg" href="#bouquets">挑选花束</a>
+        <a class="btn btn-outline btn-lg" href="tel:400-000-0000">电话订花 · 400-000-0000</a>
+      </div>
+      <div class="cta-locations">
+        <span>📍 城南总店</span><span>📍 城东分店</span><span>📍 城北工作室</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-emoji">🌸</span>
+        <span class="brand-name">花栖 Flora</span>
+        <p>以花传情 · 城中花艺工作室<br/>2018 — 至今，与你共度每一个值得用花记住的时刻。</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h4>逛逛</h4>
+          <a href="#bouquets">精选花束</a>
+          <a href="#services">服务</a>
+          <a href="#gallery">作品</a>
+          <a href="#course">课程</a>
+        </div>
+        <div>
+          <h4>帮助</h4>
+          <a href="#order">配送说明</a>
+          <a href="#order">鲜花保证</a>
+          <a href="#order">退改政策</a>
+          <a href="#order">常见问题</a>
+        </div>
+        <div>
+          <h4>联系</h4>
+          <a href="tel:400-000-0000">400-000-0000</a>
+          <a href="#">微信客服</a>
+          <a href="#">小红书 @花栖</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 花栖 Flora · 本页为示例宣传页</span>
+      <span>用 🌷 与心意制作</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
